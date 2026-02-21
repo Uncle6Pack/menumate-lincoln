@@ -1,0 +1,167 @@
+[
+    {
+        "id": "1",
+        "name": "FireWorks Restaurant",
+        "address": "5750 S 86th St, Lincoln, NE 68526",
+        "website": "https://www.google.com/search?q=https://fireworksrestaurant.com/",
+        "evidence": "Dedicated gluten-free menu (PDF)",
+        "evidence_url": "https://fireworksrestaurant.com/wp-content/uploads/2026/02/FW-Gluten-Free-Menu_2.2026.pdf",
+        "excerpt": "\u201cGLUTEN-FREE MENU \u2026 Request the notated GF modification when ordering.\u201d",
+        "cross_contact": "Menu notes fryer oil is not exclusively used for GF foods.",
+        "confidence": "High",
+        "last_checked": "2026-02-18",
+        "coords": {
+            "lat": 40.7448571,
+            "lng": -96.603011
+        },
+        "allergens": [
+            "Gluten-Free",
+            "Celiac-Safe"
+        ]
+    },
+    {
+        "id": "2",
+        "name": "Lazlo\u2019s Brewery & Grill (Historic Haymarket)",
+        "address": "210 N 7th St, Lincoln, NE 68508",
+        "website": "https://www.google.com/search?q=https://lazlosbreweryandgrill.com/",
+        "evidence": "Gluten-free menu (PDF) + allergen guidance (PDF)",
+        "evidence_url": "https://lazlosbreweryandgrill.com/wp-content/uploads/2025/09/Gulten-Free-Lazlos-Menu_9.2025.pdf",
+        "excerpt": "\u201cgluten-free foods\u2026 Substitute an Udi\u2019s Gluten-Free bun\u2026\u201d",
+        "cross_contact": "Allergen doc warns shared prep areas / fryer oil; no guarantee items are allergen-free.",
+        "confidence": "High",
+        "last_checked": "2026-02-18",
+        "coords": {
+            "lat": 40.8151019,
+            "lng": -96.7107317
+        },
+        "allergens": [
+            "Gluten-Free"
+        ]
+    },
+    {
+        "id": "3",
+        "name": "Lazlo\u2019s Brewery & Grill (South Lincoln)",
+        "address": "5900 Old Cheney Rd, Lincoln, NE 68516",
+        "website": "https://www.google.com/search?q=https://lazlosbreweryandgrill.com/",
+        "evidence": "Gluten-free menu (PDF) + allergen guidance (PDF)",
+        "evidence_url": "https://lazlosbreweryandgrill.com/wp-content/uploads/2025/09/Gulten-Free-Lazlos-Menu_9.2025.pdf",
+        "excerpt": "\u201cgluten-free foods\u2026 Substitute an Udi\u2019s Gluten-Free bun\u2026\u201d",
+        "cross_contact": "Allergen doc warns shared prep areas / fryer oil; no guarantee items are allergen-free.",
+        "confidence": "High",
+        "last_checked": "2026-02-18",
+        "coords": {
+            "lat": 40.7556148,
+            "lng": -96.6396632
+        },
+        "allergens": [
+            "Gluten-Free"
+        ]
+    },
+    {
+        "id": "4",
+        "name": "Toast",
+        "address": "7000 Pioneers Blvd, Lincoln, NE 68506",
+        "website": "https://www.google.com/search?q=https://www.toastlnk.com/",
+        "evidence": "Online menu flags GF/Vegan",
+        "evidence_url": "https://www.google.com/search?q=https://www.toastlnk.com/wp-content/uploads/2025/01/Toast2025Menu_FEBUpdate.pdf",
+        "excerpt": "\u201cGluten-free/Vegan bun available by request\u2026\u201d",
+        "cross_contact": "Online ordering notes some items may share fryer oil with gluten items (cross-contamination risk).",
+        "confidence": "Medium",
+        "last_checked": "2026-02-18",
+        "coords": {
+            "lat": 40.769776,
+            "lng": -96.624946
+        },
+        "allergens": [
+            "Gluten-Free",
+            "Vegan"
+        ]
+    },
+    {
+        "id": "5",
+        "name": "Venue Restaurant & Lounge",
+        "address": "4111 Pioneer Woods Dr Ste 100, Lincoln, NE 68506",
+        "website": "https://www.google.com/search?q=https://yourvenue.net/",
+        "evidence": "Dinner menu flags GF items; catering PDF claims GF-certified establishment",
+        "evidence_url": "https://www.google.com/search?q=https://yourvenue.net/dinner/",
+        "excerpt": "Dinner menu shows items labeled \u201cGF*\u201d.",
+        "cross_contact": "",
+        "confidence": "High",
+        "last_checked": "2026-02-18",
+        "coords": {
+            "lat": 40.8136,
+            "lng": -96.7026
+        },
+        "allergens": [
+            "Gluten-Free",
+            "Celiac-Safe"
+        ]
+    },
+    {
+        "id": "6",
+        "name": "Piedmont Bistro by Venue",
+        "address": "1265 S Cotner Blvd Ste 38, Lincoln, NE 68510",
+        "website": "https://www.google.com/search?q=https://piedmontbistro.com/",
+        "evidence": "Menu flags GF items / GF options",
+        "evidence_url": "https://www.google.com/search?q=https://piedmontbistro.com/menu/",
+        "excerpt": "Menu includes items marked GF and \u201cGF Option \u2026\u201d.",
+        "cross_contact": "",
+        "confidence": "Medium",
+        "last_checked": "2026-02-18",
+        "coords": {
+            "lat": 40.8136,
+            "lng": -96.7026
+        },
+        "allergens": [
+            "Gluten-Free"
+        ]
+    },
+    {
+        "id": "7",
+        "name": "UNL Dining \u2013 Moxie\u2019s Gluten-free Caf\u00e9 (Selleck Food Court)",
+        "address": "Inside Selleck Food Court, University of Nebraska\u2013Lincoln (Lincoln, NE)",
+        "website": "https://www.google.com/search?q=https://dining.unl.edu/",
+        "evidence": "Entirely gluten-free menu / gluten-free environment",
+        "evidence_url": "https://dining.unl.edu/moxies-gluten-free-cafe/",
+        "excerpt": "\u201cgluten-free environment hosting an entirely gluten-free menu.\u201d",
+        "cross_contact": "UNL describes controls to prevent introduction of gluten (no outside food/drink; positive air pressure).",
+        "confidence": "High",
+        "last_checked": "2026-02-18",
+        "coords": {
+            "lat": 40.8136,
+            "lng": -96.7026
+        },
+        "allergens": [
+            "Gluten-Free",
+            "Celiac-Safe"
+        ]
+    },
+    {
+        "id": "8",
+        "name": "UNL Dining \u2013 8+ Allergen-free station (Harper Dining Center)",
+        "address": "Harper Dining Center, University of Nebraska\u2013Lincoln (Lincoln, NE)",
+        "website": "https://www.google.com/search?q=https://dining.unl.edu/",
+        "evidence": "Entirely gluten-free menu / top 8 allergen-free station",
+        "evidence_url": "https://dining.unl.edu/",
+        "excerpt": "\u201c8+ station provides meals free of the top 8 allergens.\u201d",
+        "cross_contact": "Dedicated station within the dining hall.",
+        "confidence": "High",
+        "last_checked": "2026-02-18",
+        "coords": {
+            "lat": 40.8136,
+            "lng": -96.7026
+        },
+        "allergens": [
+            "Gluten-Free",
+            "Celiac-Safe",
+            "Milk (Dairy)",
+            "Eggs",
+            "Fish",
+            "Crustacean Shellfish",
+            "Tree Nuts",
+            "Peanuts",
+            "Wheat",
+            "Soybeans"
+        ]
+    }
+]
